@@ -1,0 +1,14 @@
+# Only the artist portfolio opts out of training and bulk datasets.
+# Search crawlers (including Googlebot and OAI-SearchBot) can still visit.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+Disallow: /Page/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://lilysummer.github.io/Page/sitemap.xml
